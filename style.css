@@ -1,0 +1,28 @@
+:root{--bg:#05070d;--panel:#101727;--text:#f4f7ff;--muted:#91a0bb;--line:#283552;--accent:#ffd166;--danger:#ff5f76}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:radial-gradient(circle at top,#10182a,#05070d 55%,#020306);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);overscroll-behavior:none}.app{max-width:760px;margin:auto;padding:8px}.top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.brand{font-weight:950;letter-spacing:.13em;font-size:24px}.sub{font-size:10px;color:var(--muted)}.stats{display:flex;gap:6px;flex-wrap:wrap}.pill{border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:11px;padding:7px 9px;font-weight:850}.pill span{color:var(--muted);font-weight:650;margin-right:4px}.card{position:relative;margin-top:9px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#020306}.game canvas{display:block;width:100%;height:auto;aspect-ratio:9/16;touch-action:none}.battery-wrap{position:absolute;left:14px;right:14px;bottom:11.5%;display:flex;align-items:center;gap:8px;font-size:10px;color:var(--muted);pointer-events:none}.battery{flex:1;height:8px;background:#172239;border-radius:99px;overflow:hidden}.battery-fill{height:100%;width:100%;background:#ffd166}.steer-hint{position:absolute;left:0;right:0;bottom:2.8%;text-align:center;color:rgba(255,255,255,.35);font-weight:850;font-size:12px;pointer-events:none}.small-btn{position:absolute;top:10px;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:rgba(15,22,38,.85);color:white;font-weight:900;z-index:4}.pause{right:56px}.home{right:10px}.overlay{position:absolute;inset:0;background:rgba(2,3,6,.82);display:grid;place-items:center;z-index:10}.hidden{display:none!important}.panel{width:min(86%,360px);background:#101727;border:1px solid var(--line);border-radius:18px;padding:20px;text-align:center}.panel p{color:var(--muted);line-height:1.45}.primary,.secondary{border:0;border-radius:12px;padding:11px 16px;font-weight:900}.primary{background:linear-gradient(135deg,#ffd166,#ff9b57);color:#18120a}.secondary{background:#223354;color:white;margin-left:6px}.message{text-align:center;color:var(--muted);font-size:12px;margin-top:8px}
+.big-panel{width:min(92%,560px);max-height:86%;overflow:auto;text-align:left}
+.panel-head{display:flex;align-items:center;justify-content:space-between}.panel-head h2{margin:0}.icon-btn{border:0;background:transparent;color:white;font-size:28px}
+.shop-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.shop-card,.challenge-card{border:1px solid var(--line);background:#141d30;border-radius:14px;padding:10px}.shop-card.selected{outline:2px solid #ffd166}.shop-preview{height:74px;background:#090e18;border-radius:10px;display:grid;place-items:center;margin-bottom:7px;overflow:hidden}
+.shop-card small,.challenge-card small{display:block;color:var(--muted);font-size:10px;margin:4px 0 8px}.shop-action{width:100%;border:1px solid var(--line);background:#223354;color:white;border-radius:9px;padding:7px;font-weight:900}.shop-action.buy{background:linear-gradient(135deg,#ffd166,#ff9b57);color:#17100a;border:0}
+.challenge-list{display:grid;gap:8px}.challenge-card.done{border-color:#35d0b2}.progress{height:7px;background:#172239;border-radius:99px;overflow:hidden}.progress>div{height:100%;background:#35d0b2}
+.near-pop{position:absolute;left:50%;top:24%;transform:translateX(-50%);z-index:7;color:#ffd166;font-weight:950;font-size:18px;text-shadow:0 2px 10px #000;pointer-events:none;animation:nearPop .7s ease forwards}
+@keyframes nearPop{0%{opacity:0;transform:translate(-50%,12px) scale(.85)}30%{opacity:1;transform:translate(-50%,0) scale(1.08)}100%{opacity:0;transform:translate(-50%,-34px) scale(1)}}
+
+.challenge-guide{border:1px solid var(--line);background:#0c1322;border-radius:14px;padding:12px;margin-bottom:14px}
+.challenge-guide>p{font-size:12px;margin:6px 0 12px}
+.unlock-guide{display:grid;gap:7px}
+.unlock-row{border-top:1px solid rgba(255,255,255,.08);padding-top:7px;font-size:11px;color:var(--muted)}
+.unlock-row:first-child{border-top:0;padding-top:0}
+.unlock-row b{color:var(--text)}
+.unlock-reward{color:#ffd166;font-weight:850}
+
+.checklist-intro{margin:0 0 8px!important;font-size:12px!important;color:var(--muted)}
+.challenge-check-legend{display:flex;gap:14px;color:var(--muted);font-size:10px;margin:0 0 10px}
+.challenge-list{display:grid;gap:8px}
+.challenge-card{position:relative;min-height:82px;padding:11px 11px 11px 48px!important}
+.challenge-check{position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:7px;border:2px solid #52617c;display:grid;place-items:center;font-size:14px;font-weight:950;color:white}
+.challenge-card.done .challenge-check{background:#35d0b2;border-color:#35d0b2;color:#06130f}
+.challenge-card.done{border-color:#35d0b2;opacity:.85}
+.challenge-card small{display:block;margin:3px 0!important}
+.challenge-unlock{color:#ffd166!important;font-weight:850}
+.challenge-progress-line{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:5px}
+.challenge-progress-line b{font-size:11px}
